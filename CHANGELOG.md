@@ -2,6 +2,12 @@
 
 Versions follow [semantic versioning](https://semver.org).
 
+## 0.4.3
+
+- **Fixed:** `/healthz` and the API description report the released version. Version 0.4.2
+  said 0.4.1. A test now compares it with the project file.
+- No other change.
+
 ## 0.4.2
 
 - Ministral 3 8B (Mistral, open weights, Apache 2.0) on the five trajectory cases, structured
