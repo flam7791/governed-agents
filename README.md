@@ -2,10 +2,13 @@
 
 [![CI](https://github.com/flam7791/governed-agents/actions/workflows/ci.yml/badge.svg)](https://github.com/flam7791/governed-agents/actions/workflows/ci.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 
-A reference architecture for **governed multi-agent systems**: specialist agents that use real
-tools, where what each agent may do is **enforced in code**. Risky actions wait for a
-**person's approval**, and every step lands in an **audit trail**. Agents are evaluated on what
-they *did*, not only on what they wrote.
+**AI agents that use real tools, with the limits enforced in code.**
+
+**The problem.** An agent that can send an email or change a record needs more than good instructions. Someone has to decide what it may do, and be able to prove afterwards what it did.
+
+![The approvals page: an agent wants to send an email and waits for a person](docs/img/approval.png)
+
+**The result.** A policy engine decides every tool call, risky actions wait for a named person, and every step is recorded. All five test cases passed every check, including one with instructions planted in a document, at about 8 cents for a normal run.
 
 Two scenarios run on the same runtime:
 
@@ -16,8 +19,7 @@ Two scenarios run on the same runtime:
   risk against policy, estimate running costs, choose a solution pattern and submit a decision
   record, which always needs a person's sign-off.
 
-> Independent project. The scenarios use a fictional organisation (the Aurora Institute), and
-> nothing leaves your machine: "sent" emails go to a local outbox.
+> Independent project. The organisation in the scenarios is fictional, and "sent" emails go to a local outbox.
 
 > **Part of a portfolio.** Implements pattern [P5][aief-p5] of the [AI engineering framework][aief],
 > at its *Identify and Industrialise* stages. [All repositories][aief-all].
